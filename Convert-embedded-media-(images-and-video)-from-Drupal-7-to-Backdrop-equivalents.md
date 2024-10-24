@@ -1,6 +1,6 @@
 Create a file `convert-media2backdrop.php` and paste into it:
 
-```
+```php
 <?php
 
 /**
